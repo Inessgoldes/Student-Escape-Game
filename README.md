@@ -11,6 +11,7 @@ The player can move left and right between three lanes while avoiding obstacles.
 ## 🎮 Gameplay
 
 <img src="Screenshots/gameplay.png" width="300" alt="Student Escape Gameplay">
+
 ## ✨ Features
 
 - Three-lane obstacle avoidance game
@@ -31,4 +32,3 @@ The application is organized into three main classes:
 - **SignalManager.kt** — Handles Toast notifications and vibration.
 
 
-#
